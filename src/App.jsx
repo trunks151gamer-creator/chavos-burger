@@ -1,6 +1,6 @@
-import React, { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo } from "react";
 import {
-  Flame, ShoppingBag, X, Plus, Minus, MapPin, Bike, UtensilsCrossed,
+  Flame, ShoppingBag, X, Plus, Minus, Bike, UtensilsCrossed,
   Check, ChevronRight, ClipboardList, Clock, Bell, ChevronLeft, Trash2,
 } from "lucide-react";
 
