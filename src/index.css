@@ -1,0 +1,13 @@
+:root {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #0E0B0A; /* El negro de Chavos Burger */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0E0B0A;
+  color: #F4ECE3;
+}
